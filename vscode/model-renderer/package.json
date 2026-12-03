@@ -15,12 +15,11 @@
   "dependencies": {
     "citation-js": "^0.7.22",
     "jotai": "^2.20.3",
-    "katex": "^0.16.47",
+    "katex": "^0.18.11",
     "marked": "^18.0.11",
     "oneil-ts-interfaces": "file:../../packages/ts-interfaces",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-katex": "^3.1.0",
     "react-pdf": "^10.5.0",
     "reactflow": "^11.11.4",
     "styled-components": "^6.5.3"

@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- The CLI uses pyo3 0.29, which fixes an out-of-bounds read in Python list and tuple iterators and a missing `Sync` bound on Python closures.
+- The VS Code / Cursor extension uses vscode-languageclient 12 (patched minimatch), and the rendered view uses KaTeX 0.18.
+
 ## [1.0.0-beta.6] - 2026-08-17
 
 ### Added
